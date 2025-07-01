@@ -1,0 +1,37 @@
+<body>
+<div class="top-header">
+  <mat-icon class="call-icon">call</mat-icon>
+  <a href="tel:+918757780094">+91 80846 23193</a> |
+  <a href="tel:+916585295901">+91 9234764075</a>
+</div>
+
+<mat-toolbar class="main-nav">
+ <img src="assets/mainlogo.jpg" alt="Resort Logo" class="nav-logo" />
+
+  <span class="spacer"></span>
+<a mat-button [routerLink]="'/home'">Home</a>
+<a mat-button [routerLink]="'/explore'">Explore Ghatsila</a>
+<a mat-button [routerLink]="'/home'" [fragment]="'about-split'">About Us</a>
+<a mat-button [routerLink]="'/home'" [fragment]="'restaurant-section'">Restaurant</a>  
+<a mat-button [routerLink]="'/home'" [fragment]="'retreats-section'">Rooms</a>
+<a mat-button [routerLink]="'/home'" [fragment]="'amenities-section'">Amenities</a>
+<a mat-button [routerLink]="'/gallery'">Gallery</a>
+<a mat-button [routerLink]="'/home'" [fragment]="'contact-section'">Contact</a>
+
+</mat-toolbar>
+
+<div class="main-content">
+  <router-outlet></router-outlet>
+</div>
+
+<footer class="footer">
+  <div>
+    <a href="#">Privacy Policy</a> |
+    <a href="#">Terms of Service</a> |
+    <a href="#">Cancellation & Policy</a>
+  </div>
+  <div><b>© 2024 , Gulmohar  Resort</b>
+  </div>
+</footer>
+    
+</body>

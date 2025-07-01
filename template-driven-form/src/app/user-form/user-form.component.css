@@ -1,0 +1,48 @@
+ 
+.form-container {
+    background-color: #b0a1ae;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    max-width: 700px;
+    margin: 0 auto;
+  }
+  
+  h2 {
+    text-align: center;
+    color: #544040;
+  }
+  
+  .form-group {
+    margin-bottom: 10px;
+  }
+  
+  input,
+  select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #b9acb7;
+    border-radius: 5px;
+  }
+  
+  button {
+    width: 100%;
+    padding: 20px;
+    background-color: #3e9dd8;
+    color: rgb(163, 189, 212);
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  button:disabled {
+    background-color: #423d44;
+  }
+  
+  .error {
+    color: rgb(65, 1, 1);
+    font-size: 12px;
+  }
+  

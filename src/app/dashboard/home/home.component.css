@@ -1,0 +1,621 @@
+body {
+  margin: 0;
+  background-color: #f9f9f4;
+  font-family: fangsong;
+}
+
+/* HERO SECTION */
+.hero-section-alt {
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 70vh;
+  background-color: #ecf6e7;
+  align-items: center;
+  justify-content: space-between;
+  padding: 100px;
+  gap: 50px;
+}
+
+.left-text {
+  flex: 1 1 50%;
+  color: #2e5e38;
+}
+
+.left-text h2 {
+  font-size: 35px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.left-text p {
+  font-size: 20px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 20px;
+}
+
+/* BUTTONS */
+.btn, .book-btn, .contact-btn, .know-more-btn, .explore-btn {
+  padding: 12px 24px;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.book-btn, .contact-btn, .know-more-btn {
+  background-color: #2e5e38;
+  color: #fff;
+}
+
+.book-btn:hover, .contact-btn:hover, .know-more-btn:hover {
+  background-color: #3d754a;
+}
+
+.explore-btn {
+  background-color: #fff;
+  color: #2e5e38;
+  border: 2px solid #2e5e38;
+}
+
+.explore-btn:hover {
+  background-color: #2e5e38;
+  color: #fff;
+}
+
+.know-more-btn {
+  padding: 12px 25px;
+  font-size: 15px;
+  background-color: #000;
+}
+
+.know-more-btn:hover {
+  background-color: #333;
+}
+
+/* IMAGE BLOCK */
+.right-image-rect {
+  flex: 1 1 45%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.right-image-rect img {
+  width: 100%;
+  max-width: 800px;
+  border-radius: 20px;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* EXPLORE SECTION */
+.explore-section {
+  position: relative;
+  background: url('/assets/lake.jpg') no-repeat center center/cover;
+  min-height: 80vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 200px;
+  text-align: left;
+}
+
+.explore-content, .restaurant-content {
+  background: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 10px;
+  max-width: 800px;
+}
+
+.explore-content h2, .restaurant-content h2 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.explore-content p, .restaurant-content p {
+  font-size: 17px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+/* RESTAURANT SECTION */
+.restaurant-section {
+  position: relative;
+  background: url('/assets/multi.webp') no-repeat center center/cover;
+  min-height: 75vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 200px;
+  color: white;
+  text-align: left;
+}
+
+/* RETREATS SECTION */
+.retreats-section {
+  padding: 80px 100px;
+  background-color: #d9dad0;
+  text-align: center;
+  color: #2e5e38;
+}
+
+.retreats-section h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.retreat-intro {
+  font-size: 18px;
+  margin: 0 auto 50px;
+  max-width: 800px;
+  line-height: 1.6;
+}
+
+.retreat-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+}
+
+.retreat-card {
+  background-color: #f9f9f9;
+  color: #444;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  width: 300px;
+  transition: transform 0.3s ease;
+}
+
+.retreat-card:hover {
+  transform: translateY(-5px);
+}
+
+.retreat-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.retreat-text {
+  padding: 20px;
+}
+
+.retreat-text h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.retreat-text p {
+  font-size: 15px;
+  color: #555;
+}
+
+/* ABOUT SECTION */
+.about-intro {
+  text-align: center;
+  padding: 80px 100px 40px;
+  background-color: #a8cfa6;
+  color: #2e5e38;
+}
+
+.about-intro h2 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.about-intro p {
+  font-size: 18px;
+  max-width: 800px;
+  margin: auto;
+  line-height: 1.7;
+}
+
+.about-split, .about-split.reverse {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 60px 100px;
+  background-color: #a8cfa6;
+  color: #2e5e38;
+  gap: 40px;
+}
+
+.about-split.reverse {
+  flex-direction: row-reverse;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 550px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.about-text {
+  flex: 1 1 50%;
+  padding-left: 40px;
+}
+
+.about-text h3 {
+  font-size: 28px;
+  font-weight: 600;
+  margin: 15px;
+}
+
+.about-text ul, .custom-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.about-text ul li, .custom-list li {
+  display: flex;
+  align-items: center;
+  font-size: 17px;
+  line-height: 1.8;
+  margin-bottom: 12px;
+  gap: 10px;
+}
+
+.about-text ul li mat-icon, .custom-list mat-icon {
+  font-size: 22px;
+  color: #000;
+}
+
+/* AMENITIES SECTION */
+.amenities-section {
+  background-color: #f9f9f4;
+  color: #222;
+}
+
+.amenities-heading {
+  text-align: center;
+  font-size: 48px;
+  font-weight: 700;
+  margin: 20px;
+  color: #222;
+}
+
+.amenities-intro {
+  max-width: 800px;
+  margin: 0 auto 50px;
+  font-size: 18px;
+  line-height: 1.6;
+  text-align: center;
+  color: #444;
+}
+
+.amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.amenity-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.super-large-icon {
+  font-size: 70px !important;
+  color: #222;
+  margin-bottom: 15px;
+  height: 70px;
+  width: 70px;
+}
+
+.amenity-item span {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* TESTIMONIALS */
+.testimonials-section {
+  background-color: #d9dad0;
+  padding: 80px 100px;
+  text-align: center;
+  color: #2e5e38;
+}
+
+.testimonials-section h2 {
+  font-size: 36px;
+  margin-bottom: 60px;
+  font-weight: 600;
+}
+
+.testimonial-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  width: 100%;
+}
+
+.testimonial-card {
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 40px;
+  width: calc(47% - 20px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  min-height: 300px;
+  position: relative;
+}
+
+.testimonial-card.right {
+  text-align: right;
+}
+
+.testimonial-card p {
+  font-size: 18px;
+  line-height: 1.8;
+  margin: 0;
+  font-style: italic;
+}
+
+.testimonial-card h4 {
+  margin-top: 30px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.testimonial-card span {
+  font-size: 15px;
+  color: #555;
+}
+
+.top-left {
+  position: absolute;
+  top: 15px;
+  left: 20px;
+  font-size: 80px;
+  color: #000;
+}
+
+.botam-right {
+  position: absolute;
+  bottom: 15px;
+  right: 20px;
+  font-size: 80px;
+  color: #000;
+}
+
+/* CONTACT SECTION */
+.contact-section {
+  background-color: #ecf6e7;
+  padding: 80px 100px;
+  text-align: center;
+}
+
+.contact-section h2 {
+  font-size: 36px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.contact-text {
+  font-size: 18px;
+  color: #2e5e38;
+  line-height: 1.7;
+  max-width: 900px;
+  margin: 0 auto 40px;
+}
+
+.contact-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+ 
+
+/* RESPONSIVE BREAKPOINTS */
+
+/* Large desktops and laptops */
+@media (max-width: 1200px) {
+  .hero-section-alt {
+    padding: 80px 60px;
+  }
+
+  .explore-section, .restaurant-section {
+    padding: 60px 80px;
+  }
+
+  .retreats-section {
+    padding: 60px 80px;
+  }
+
+  .about-intro,
+  .about-split,
+  .about-split.reverse,
+  .contact-section,
+  .testimonials-section {
+    padding: 60px 80px;
+  }
+}
+
+/* Medium tablets and smaller laptops */
+@media (max-width: 992px) {
+  .hero-section-alt {
+    flex-direction: column;
+    padding: 50px 40px;
+    text-align: center;
+  }
+
+  .left-text, .right-image-rect {
+    flex: 1 1 100%;
+  }
+
+  .right-image-rect img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .explore-section, .restaurant-section {
+    padding: 40px 40px;
+    text-align: center;
+  }
+
+  .explore-content, .restaurant-content {
+    max-width: 100%;
+    padding: 30px 20px;
+  }
+
+  .retreats-section {
+    padding: 40px 40px;
+  }
+
+  .retreat-grid {
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .about-intro,
+  .about-split,
+  .about-split.reverse,
+  .contact-section,
+  .testimonials-section {
+    padding: 40px 40px;
+  }
+
+  .about-split, .about-split.reverse {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .about-text {
+    padding-left: 0;
+  }
+
+  .amenities-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+/* Small tablets and large phones */
+@media (max-width: 768px) {
+  .hero-section-alt {
+    padding: 40px 20px;
+  }
+
+  .left-text h2 {
+    font-size: 28px;
+  }
+
+  .left-text p {
+    font-size: 16px;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .explore-section, .restaurant-section {
+    padding: 30px 20px;
+  }
+
+  .retreat-card {
+    width: 100%;
+  }
+
+  .about-intro h2,
+  .retreats-section h2,
+  .testimonials-section h2 {
+    font-size: 28px;
+  }
+
+  .amenities-grid {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+
+/* Phones and very small screens */
+@media (max-width: 480px) {
+  body {
+    font-size: 14px;
+  }
+
+  .hero-section-alt {
+    padding: 30px 15px;
+  }
+
+  .left-text h2 {
+    font-size: 24px;
+  }
+
+  .left-text p {
+    font-size: 14px;
+  }
+
+  .hero-buttons .btn {
+    padding: 10px 18px;
+    font-size: 14px;
+  }
+
+  .explore-section, .restaurant-section {
+    padding: 20px 15px;
+  }
+
+  .explore-content, .restaurant-content {
+    padding: 20px 15px;
+  }
+
+  .retreats-section {
+    padding: 30px 15px;
+  }
+
+  .retreat-grid {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .retreat-card {
+    width: 100%;
+  }
+
+  .about-intro,
+  .about-split,
+  .about-split.reverse,
+  .contact-section,
+  .testimonials-section {
+    padding: 30px 15px;
+  }
+
+  .amenities-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .testimonial-card {
+    width: 100%;
+    padding: 25px;
+  }
+
+  .testimonial-card p {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,29 @@
+<body>
+  
+
+<section class="gallery-section">
+  <h2>Gallery</h2>
+  <div class="gallery-grid">
+    <img
+      *ngFor="let img of galleryImages"
+      [src]="img.small"
+      alt="Gallery Image"
+      class="gallery-img"
+      (click)="openModal(img)"
+    />
+  </div>
+
+  <!-- Modal -->
+  <div
+    class="modal"
+    [style.display]="modalOpen ? 'block' : 'none'"
+    (click)="closeModal()"
+  >
+    <span class="close" (click)="closeModal(); $event.stopPropagation()"
+      >&times;</span
+    >
+  <img class="modal-content" [src]="modalImageSrc" (click)="$event.stopPropagation()" />
+
+  </div>
+</section>
+</body>
