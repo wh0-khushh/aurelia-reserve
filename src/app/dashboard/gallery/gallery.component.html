@@ -1,29 +1,198 @@
-<body>
-  
+<section class="gallery" id="gallery">
 
-<section class="gallery-section">
-  <h2>Gallery</h2>
-  <div class="gallery-grid">
-    <img
-      *ngFor="let img of galleryImages"
-      [src]="img.small"
-      alt="Gallery Image"
-      class="gallery-img"
-      (click)="openModal(img)"
-    />
-  </div>
+    <div class="section-title">
 
-  <!-- Modal -->
-  <div
-    class="modal"
-    [style.display]="modalOpen ? 'block' : 'none'"
-    (click)="closeModal()"
-  >
-    <span class="close" (click)="closeModal(); $event.stopPropagation()"
-      >&times;</span
-    >
-  <img class="modal-content" [src]="modalImageSrc" (click)="$event.stopPropagation()" />
+        <span class="subtitle">
+            PHOTO GALLERY
+        </span>
 
-  </div>
+        <h2>
+            Discover Aurelia Through Every Frame
+        </h2>
+
+        <p>
+            Every corner of Aurelia Reserve reflects timeless elegance,
+            luxurious comfort and unforgettable experiences designed for
+            travellers seeking the extraordinary.
+        </p>
+
+    </div>
+
+    <div class="gallery-grid">
+
+        <!-- Row 1 -->
+
+        <img
+        src="assets/images/gallery/heroOtherSide.jpg"
+        alt="Resort Exterior"
+        (click)="openImage(0)">
+
+        <img
+        src="assets/images/gallery/resortBathroom.jpg"
+        alt="Luxury Bathroom"
+        (click)="openImage(1)">
+
+        <img
+        src="assets/images/gallery/resortInterior.jpg"
+        alt="Luxury Interior"
+        (click)="openImage(2)">
+
+        <img
+        src="assets/images/gallery/resortCoupleRelax.jpg"
+        alt="Couple Relax"
+        (click)="openImage(3)">
+
+
+        <!-- Row 2 -->
+
+        <img
+        src="assets/images/gallery/heroSidefront.jpg"
+        alt="Front View"
+        (click)="openImage(4)">
+
+        <img
+        src="assets/images/gallery/resortThePool.jpg"
+        alt="Infinity Pool"
+        (click)="openImage(5)">
+
+        <img
+        src="assets/images/gallery/resortDrinks.jpg"
+        alt="Signature Drinks"
+        (click)="openImage(6)">
+
+        <img
+        src="assets/images/gallery/resortCoupleFav.jpg"
+        alt="Luxury Experience"
+        (click)="openImage(7)">
+
+
+        <!-- Row 3 -->
+
+        <img
+        src="assets/images/gallery/heroSideview.jpg"
+        alt="Side View"
+        (click)="openImage(8)">
+
+        <img
+        src="assets/images/gallery/resortNightView.jpg"
+        alt="Night View"
+        (click)="openImage(9)">
+
+        <img
+        src="assets/images/gallery/resortTrademills.jpg"
+        alt="Fitness Studio"
+        (click)="openImage(10)">
+
+        <img
+        src="assets/images/gallery/resortArchitecture.jpg"
+        alt="Architecture"
+        (click)="openImage(11)">
+
+
+        <!-- Row 4 -->
+
+        <img
+        src="assets/images/about/resortExterior.jpg"
+        alt="Resort Exterior"
+        (click)="openImage(12)">
+
+        <img
+        src="assets/images/rooms/room2.jpg"
+        alt="Luxury Villa"
+        (click)="openImage(13)">
+
+        <img
+        src="assets/images/gallery/resortLobby.jpg"
+        alt="Luxury Lobby"
+        (click)="openImage(14)">
+
+        <img
+        src="assets/images/gallery/resortNightPool.jpg"
+        alt="Night Pool"
+        (click)="openImage(15)">
+
+
+        <!-- Row 5 -->
+
+        <img
+        src="assets/images/rooms/room1.jpg"
+        alt="Premium Suite"
+        (click)="openImage(16)">
+
+        <img
+        src="assets/images/gallery/resortBuffet.jpg"
+        alt="Breakfast Buffet"
+        (click)="openImage(17)">
+
+        <img
+        src="assets/images/gallery/resprtGym.jpg"
+        alt="Fitness Centre"
+        (click)="openImage(18)">
+
+        <img
+        src="assets/images/gallery/resortSittingArea.jpg"
+        alt="Luxury Lounge"
+        (click)="openImage(19)">
+
+        <!-- Last -->
+
+        <img
+        src="assets/images/rooms/room3.jpg"
+        alt="Luxury Room"
+        (click)="openImage(20)">
+
+    </div>
+
 </section>
-</body>
+
+
+<!-- LIGHTBOX -->
+
+
+<div
+class="lightbox"
+*ngIf="lightboxOpen"
+(click)="closeImage()">
+
+    <span
+    class="close"
+    (click)="closeImage(); $event.stopPropagation()">
+
+        &times;
+
+    </span>
+
+
+    <button
+    class="nav prev"
+    (click)="previousImage(); $event.stopPropagation()">
+
+        &#10094;
+
+    </button>
+
+
+    <img
+    [src]="images[currentIndex]"
+    [alt]="'Gallery Image '+(currentIndex+1)"
+    (click)="$event.stopPropagation()">
+
+
+    <button
+    class="nav next"
+    (click)="nextImage(); $event.stopPropagation()">
+
+        &#10095;
+
+    </button>
+
+
+    <div class="counter">
+
+        {{currentIndex+1}}
+        /
+        {{images.length}}
+
+    </div>
+
+</div>

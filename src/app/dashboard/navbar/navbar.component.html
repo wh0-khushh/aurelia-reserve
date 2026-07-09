@@ -1,0 +1,33 @@
+<header class="navbar">
+
+    <a href="#home" class="logo">
+        <img src="assets/logos/goldenLogo.png" alt="Aurelia Logo">
+    </a>
+
+    <button class="menu-toggle" (click)="toggleMenu()">
+        ☰
+    </button>
+
+    <nav class="nav-links" [class.active]="menuOpen">
+
+        <a href="#home" (click)="closeMenu()">Home</a>
+        <a href="#about" (click)="closeMenu()">About</a>
+        <a href="#suites" (click)="closeMenu()">Suites</a>
+        <a href="#experiences" (click)="closeMenu()">Experiences</a>
+        <a href="#explore" (click)="closeMenu()">Amenities</a>
+        <a href="#gallery" (click)="closeMenu()">Gallery</a>
+        <a href="#footer" (click)="closeMenu()">Contact</a>
+
+        <a href="#cta"
+           class="reserve-btn mobile-btn"
+           (click)="closeMenu()">
+            Reserve Stay
+        </a>
+
+    </nav>
+
+    <a href="#cta" class="reserve-btn desktop-btn">
+        Reserve Stay
+    </a>
+
+</header>

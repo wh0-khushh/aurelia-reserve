@@ -1,40 +1,94 @@
-import { Component, OnInit } from '@angular/core';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-gallery',
   templateUrl: './gallery.component.html',
   styleUrls: ['./gallery.component.css']
 })
-export class GalleryComponent implements OnInit {
 
-  modalOpen = false;
-  modalImageSrc = '';
+export class GalleryComponent {
 
-  galleryImages = [
-    { small: 'assets/gallery1.webp', large: 'assets/gallery1.webp' },
-    { small: 'assets/resortLogo.avif', large: 'assets/resortLogo.avif' },
-    { small: 'assets/night.webp', large: 'assets/night.webp' },
-    { small: 'assets/multi.webp', large: 'assets/multi.webp' },
-    { small: 'assets/blueBrick.webp', large: 'assets/blueBrick.webp' },
-    { small: 'assets/redBrick.webp', large: 'assets/redBrick.webp' },
-    { small: 'assets/about2.webp', large: 'assets/about2.webp' },
-    { small: 'assets/gallery3.jpg', large: 'assets/gallery3.jpg' },
-    { small: 'assets/gallery2.webp', large: 'assets/gallery2.webp' },
-    { small: 'assets/about1.webp', large: 'assets/about1.webp' },
-    { small: 'assets/gallery4.webp', large: 'assets/gallery4.webp' },
-    { small: 'assets/gallery5.jpg', large: 'assets/gallery5.jpg' }
+  lightboxOpen = false;
+
+  currentIndex = 0;
+
+  images: string[] = [
+
+    'assets/images/gallery/heroOtherSide.jpg',
+
+    'assets/images/gallery/resortBathroom.jpg',
+
+    'assets/images/gallery/resortInterior.jpg',
+
+    'assets/images/gallery/resortCoupleRelax.jpg',
+
+    'assets/images/gallery/heroSidefront.jpg',
+
+    'assets/images/gallery/resortThePool.jpg',
+
+    'assets/images/gallery/resortDrinks.jpg',
+
+    'assets/images/gallery/resortCoupleFav.jpg',
+
+    'assets/images/gallery/heroSideview.jpg',
+
+    'assets/images/gallery/resortNightView.jpg',
+
+    'assets/images/gallery/resortTrademills.jpg',
+
+    'assets/images/gallery/resortArchitecture.jpg',
+
+    'assets/images/about/resortExterior.jpg',
+
+    'assets/images/rooms/room2.jpg',
+
+    'assets/images/gallery/resortLobby.jpg',
+
+    'assets/images/gallery/resortNightPool.jpg',
+
+    'assets/images/rooms/room1.jpg',
+
+    'assets/images/gallery/resortBuffet.jpg',
+
+    'assets/images/gallery/resprtGym.jpg',
+
+    'assets/images/gallery/resortSittingArea.jpg',
+
+    'assets/images/rooms/room3.jpg'
+
   ];
 
-  constructor() { }
+  openImage(index: number): void {
 
-  ngOnInit(): void { }
+    this.currentIndex = index;
 
-  openModal(image: { small: string; large: string }) {
-    this.modalImageSrc = image.large;
-    this.modalOpen = true;
+    this.lightboxOpen = true;
+
+    document.body.style.overflow = 'hidden';
+
   }
 
-  closeModal() {
-    this.modalOpen = false;
+  closeImage(): void {
+
+    this.lightboxOpen = false;
+
+    document.body.style.overflow = 'auto';
+
   }
+
+  nextImage(): void {
+
+    this.currentIndex =
+      (this.currentIndex + 1) % this.images.length;
+
+  }
+
+  previousImage(): void {
+
+    this.currentIndex =
+      (this.currentIndex - 1 + this.images.length) %
+      this.images.length;
+
+  }
+
 }
