@@ -1,27 +1,238 @@
-# Resort
+# 🏨 Aurelia Reserve
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 14.2.13.
+<p align="center">
+  <b>A Luxury Resort Landing Page built with Angular 14</b>
+</p>
 
-## Development server
+<p align="center">
+  Elegant • Responsive • Modern • Interactive
+</p>
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+---
 
-## Code scaffolding
+## 🌐 Live Demo
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+🔗 **https://aurelia-reserve.netlify.app**
 
-## Build
+---
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## 📖 Overview
 
-## Running unit tests
+Aurelia Reserve is a modern luxury resort landing page designed to deliver a premium digital experience. The project focuses on elegant UI, responsive layouts, smooth interactions, and visually appealing sections that reflect the sophistication of a luxury hospitality brand.
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+The website is fully responsive and optimized for desktop, tablet, and mobile devices.
 
-## Running end-to-end tests
+---
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+# ✨ Features
 
-## Further help
+- 🏨 Premium luxury-inspired UI
+- 📱 Fully Responsive Design
+- 🎞️ Hero Image Slideshow
+- 🍔 Responsive Hamburger Navigation
+- 🛏️ Luxury Suites Section
+- 🌅 Experiences Showcase
+- 💎 Premium Amenities Section
+- 🖼️ Interactive Gallery with Lightbox
+- 📩 Contact Section
+- 🎨 Smooth Hover Animations
+- ⚡ Fast and Clean User Experience
+- 🌍 Live Deployment using Netlify
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+---
+
+# 🛠️ Tech Stack
+
+| Technology | Usage |
+|------------|-------|
+| Angular 14 | Frontend Framework |
+| TypeScript | Application Logic |
+| HTML5 | Structure |
+| CSS3 | Styling |
+| JavaScript | Functionality |
+| Git | Version Control |
+| GitHub | Source Code Hosting |
+| Netlify | Deployment |
+
+---
+
+# 📂 Project Structure
+
+```text
+src/
+│
+├── app/
+│   ├── navbar/
+│   ├── hero/
+│   ├── about/
+│   ├── suites/
+│   ├── experiences/
+│   ├── amenities/
+│   ├── gallery/
+│   ├── testimonials/
+│   ├── cta/
+│   ├── contact/
+│   └── footer/
+│
+├── assets/
+│   ├── images/
+│   ├── logos/
+│   └── icons/
+│
+└── styles.css
+```
+
+---
+
+# 📸 Project Preview
+
+### Hero Section
+
+> *(Screenshot coming soon)*
+
+---
+
+### About Section
+
+> *(Screenshot coming soon)*
+
+---
+
+### Luxury Suites
+
+> *(Screenshot coming soon)*
+
+---
+
+### Experiences
+
+> *(Screenshot coming soon)*
+
+---
+
+### Premium Amenities
+
+> *(Screenshot coming soon)*
+
+---
+
+### Interactive Gallery
+
+> *(Screenshot coming soon)*
+
+---
+
+### Mobile Responsive View
+
+> *(Screenshot coming soon)*
+
+---
+
+# 🚀 Getting Started
+
+## Clone the repository
+
+```bash
+git clone https://github.com/wh0-khushh/aurelia-reserve.git
+```
+
+Move into the project directory
+
+```bash
+cd aurelia-reserve
+```
+
+Install dependencies
+
+```bash
+npm install
+```
+
+Run the development server
+
+```bash
+ng serve
+```
+
+Open your browser
+
+```text
+http://localhost:4200
+```
+
+---
+
+# 📦 Production Build
+
+```bash
+ng build --configuration production
+```
+
+---
+
+# 📱 Responsive Design
+
+The project is optimized for:
+
+- 💻 Desktop
+- 💻 Laptop
+- 📱 Tablet
+- 📱 Mobile Devices
+
+---
+
+# 🎯 Learning Outcomes
+
+While building this project, I practiced:
+
+- Angular Component Architecture
+- TypeScript
+- Responsive Web Design
+- CSS Animations
+- Image Optimization
+- Git & GitHub Workflow
+- Netlify Deployment
+- UI/UX Design Principles
+
+---
+
+# 🚀 Future Enhancements
+
+- Online Room Booking
+- Backend Integration
+- Authentication
+- Payment Gateway
+- Admin Dashboard
+- Room Availability System
+- Reviews API
+- Dark Mode
+- Multi-language Support
+
+---
+
+## 👩‍💻 Developer
+
+**Khushi Kumari**
+
+Frontend Developer Intern
+
+🌐 **Live Demo:** https://aurelia-reserve.netlify.app
+
+💻 **GitHub:** https://github.com/wh0-khushh
+
+💼 **LinkedIn:** https://www.linkedin.com/in/khushi-kumari-b95652409
+---
+
+# ⭐ Support
+
+If you enjoyed this project, consider giving it a ⭐ on GitHub.
+
+It helps support my work and encourages me to build more projects.
+
+---
+
+## 📄 License
+
+This project is intended for educational and portfolio purposes.
+
+© 2026 Khushi Kumari. All Rights Reserved.
