@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Elegant • Responsive • Modern • Interactive
+  Elegant • Responsive • Interactive • Luxury Experience
 </p>
 
 ---
@@ -84,47 +84,47 @@ src/
 
 ---
 
-# 📸 Project Preview
+## 📸 Project Preview
 
-### Hero Section
+### 🏠 Hero Section
 
-> *(Screenshot coming soon)*
-
----
-
-### About Section
-
-> *(Screenshot coming soon)*
+![Hero](screenshots/hero.png)
 
 ---
 
-### Luxury Suites
+### 🏛 About Section
 
-> *(Screenshot coming soon)*
-
----
-
-### Experiences
-
-> *(Screenshot coming soon)*
+![About](screenshots/about.png)
 
 ---
 
-### Premium Amenities
+### 🛏 Luxury Suites
 
-> *(Screenshot coming soon)*
-
----
-
-### Interactive Gallery
-
-> *(Screenshot coming soon)*
+![Suites](screenshots/suites.png)
 
 ---
 
-### Mobile Responsive View
+### 🌅 Experiences
 
-> *(Screenshot coming soon)*
+![Experiences](screenshots/experiences.png)
+
+---
+
+### 💎 Premium Amenities
+
+![Amenities](screenshots/amenities.png)
+
+---
+
+### 🖼 Interactive Gallery
+
+![Gallery](screenshots/gallery.png)
+
+---
+
+### 📱 Mobile Responsive View
+
+![Mobile](screenshots/mobile.png)
 
 ---
 
@@ -216,11 +216,14 @@ While building this project, I practiced:
 
 Frontend Developer Intern
 
-🌐 **Live Demo:** https://aurelia-reserve.netlify.app
+🌐 **Live Demo**
+https://aurelia-reserve.netlify.app
 
-💻 **GitHub:** https://github.com/wh0-khushh
+💻 **GitHub**
+https://github.com/wh0-khushh
 
-💼 **LinkedIn:** https://www.linkedin.com/in/khushi-kumari-b95652409
+💼 **LinkedIn**
+https://www.linkedin.com/in/khushi-kumari-b95652409
 
 
 ---
